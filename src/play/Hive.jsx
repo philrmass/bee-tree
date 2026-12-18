@@ -1,10 +1,12 @@
+import { press } from '../../utilities/press.js';
+
 // Seven hexagons in rows of 2-3-2, the center letter in the middle.
 export function Hive({ center, outer, onLetter }) {
   const cell = (letter, isCenter = false) => (
     <button
       key={letter}
       class={`cell${isCenter ? ' center' : ''}`}
-      onClick={() => onLetter(letter)}
+      {...press(() => onLetter(letter))}
       aria-label={letter}
     >
       {letter}

@@ -4,6 +4,7 @@ import { getRank, isPangram, totalScore, wordScore } from '../../utilities/score
 import { buildHintRows, revealNext } from '../../utilities/hints.js';
 import { loadProgress, saveProgress } from '../progress.js';
 import { Hive } from './Hive.jsx';
+import { press } from '../../utilities/press.js';
 import { Hints } from './Hints.jsx';
 import { Found } from './Found.jsx';
 import { Ranks } from './Ranks.jsx';
@@ -114,9 +115,9 @@ export function Game({ puzzle, showRanks, onToggleRanks }) {
           <Hive center={center} outer={order} onLetter={type} />
 
           <div class="controls">
-            <button onClick={erase}>Delete</button>
-            <button onClick={shuffle} aria-label="Shuffle">Shuffle</button>
-            <button onClick={submit}>Enter</button>
+            <button {...press(erase)}>Delete</button>
+            <button {...press(shuffle)} aria-label="Shuffle">Shuffle</button>
+            <button {...press(submit)}>Enter</button>
           </div>
         </div>
         {showRanks && <Ranks score={score} maxScore={maxScore} />}
