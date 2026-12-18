@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "center": "u",
+  "outer": [
+    "e",
+    "i",
+    "k",
+    "l",
+    "p",
+    "y"
+  ],
+  "pangrams": [
+    "puppylike"
+  ],
+  "answers": [
+    "lieu",
+    "lull",
+    "lulu",
+    "pileup",
+    "puke",
+    "pule",
+    "puli",
+    "pull",
+    "pulley",
+    "pulp",
+    "pulpy",
+    "pupil",
+    "puppy",
+    "puppylike",
+    "ukulele",
+    "upkeep",
+    "yule",
+    "yuppie"
+  ],
+  "id": 23311,
+  "editor": "Sam Ezersky"
+}

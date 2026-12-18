@@ -92,6 +92,12 @@ button.small {
   text-decoration: none;
 }
 
+.version {
+  margin-left: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
 .tabs {
   display: flex;
   gap: 1rem;
