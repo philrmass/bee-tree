@@ -2,6 +2,7 @@ import { LocationProvider, Router, Route, useLocation } from 'preact-iso';
 import { Play } from './play/Play.jsx';
 import { Lists } from './lists/Lists.jsx';
 import { Stats } from './stats/Stats.jsx';
+import { version } from '../package.json';
 
 function Tabs() {
   const { path } = useLocation();
@@ -29,7 +30,10 @@ export function App() {
   return (
     <LocationProvider>
       <header class="app-header">
-        <a href="/" class="brand">Bee Tree</a>
+        <div>
+          <a href="/" class="brand">Bee Tree</a>
+          <span class="version">v {version.split('.').slice(0, 2).join('.')}</span>
+        </div>
         <Tabs />
       </header>
       <Router>

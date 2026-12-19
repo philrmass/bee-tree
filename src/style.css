@@ -92,6 +92,12 @@ button.small {
   text-decoration: none;
 }
 
+.version {
+  margin-left: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
 .tabs {
   display: flex;
   gap: 1rem;
@@ -248,6 +254,7 @@ button.small {
   flex-direction: column;
   align-items: center;
   margin: 0.5rem 0 1rem;
+  touch-action: none;
 }
 
 .hive-row {
@@ -301,6 +308,7 @@ button.small {
   display: flex;
   justify-content: center;
   gap: 0.75rem;
+  touch-action: none;
 }
 
 /* Sections below the hive */
