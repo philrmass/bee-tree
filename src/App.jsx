@@ -32,7 +32,7 @@ export function App() {
       <header class="app-header">
         <div>
           <a href="/" class="brand">Bee Tree</a>
-          <span class="version">v {version.split('.').slice(0, 2).join('.')}</span>
+          <span class="version">v {version}</span>
         </div>
         <Tabs />
       </header>
