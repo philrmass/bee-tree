@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-16",
+  "center": "w",
+  "outer": [
+    "d",
+    "h",
+    "i",
+    "l",
+    "o",
+    "t"
+  ],
+  "pangrams": [
+    "withhold"
+  ],
+  "answers": [
+    "hollow",
+    "howl",
+    "twilit",
+    "twill",
+    "twit",
+    "whit",
+    "widow",
+    "widowhood",
+    "width",
+    "wild",
+    "wildwood",
+    "will",
+    "willow",
+    "wilt",
+    "with",
+    "withhold",
+    "wood",
+    "woohoo",
+    "wool",
+    "woot"
+  ],
+  "id": 28199,
+  "editor": "Sam Ezersky"
+}

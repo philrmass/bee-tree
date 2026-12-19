@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "center": "u",
+  "outer": [
+    "a",
+    "d",
+    "m",
+    "o",
+    "p",
+    "r"
+  ],
+  "pangrams": [
+    "pompadour"
+  ],
+  "answers": [
+    "amour",
+    "arum",
+    "aura",
+    "aurora",
+    "dour",
+    "drum",
+    "dumdum",
+    "dump",
+    "durum",
+    "maraud",
+    "mudroom",
+    "murmur",
+    "muumuu",
+    "paramour",
+    "pompadour",
+    "pour",
+    "proud",
+    "puma",
+    "pump",
+    "pupa",
+    "purr",
+    "rumor",
+    "rump",
+    "updo",
+    "uproar"
+  ],
+  "id": 24192,
+  "editor": "Sam Ezersky"
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "center": "y",
+  "outer": [
+    "a",
+    "m",
+    "n",
+    "o",
+    "t",
+    "x"
+  ],
+  "pangrams": [
+    "taxonomy"
+  ],
+  "answers": [
+    "anatomy",
+    "annoy",
+    "antonym",
+    "antonymy",
+    "many",
+    "mayo",
+    "mommy",
+    "mononym",
+    "monotony",
+    "moony",
+    "myna",
+    "nanny",
+    "natty",
+    "oaty",
+    "onyx",
+    "tatty",
+    "taxonomy",
+    "tony"
+  ],
+  "id": 23572,
+  "editor": "Sam Ezersky"
+}
