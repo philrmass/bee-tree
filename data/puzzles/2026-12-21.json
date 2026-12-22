@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-21",
+  "center": "k",
+  "outer": [
+    "a",
+    "m",
+    "n",
+    "o",
+    "r",
+    "w"
+  ],
+  "pangrams": [
+    "workman",
+    "workwoman"
+  ],
+  "answers": [
+    "amok",
+    "anorak",
+    "karma",
+    "know",
+    "known",
+    "koan",
+    "kook",
+    "korma",
+    "krona",
+    "kronor",
+    "mako",
+    "mark",
+    "monk",
+    "nonwork",
+    "nook",
+    "okra",
+    "rank",
+    "rook",
+    "wonk",
+    "work",
+    "workman",
+    "workroom",
+    "workwoman"
+  ],
+  "id": 22732,
+  "editor": "Sam Ezersky"
+}

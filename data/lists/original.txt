@@ -114,7 +114,6 @@ abomasal
 abomasum
 abomination
 aborad
-aboral
 abord
 aborning
 abort
@@ -1046,12 +1045,10 @@ alated
 alauda
 alaudidae
 alaw
-alba
 albacore
 albania
 albanian
 albany
-albata
 albatross
 albedo
 albeit
@@ -1232,6 +1229,7 @@ allium
 allness
 allocable
 allocation
+allocator
 allodium
 allogamous
 allogamy
@@ -3229,7 +3227,6 @@ aztecan
 azure
 azygous
 azymia
-baal
 baas
 baba
 babar
@@ -3387,8 +3384,6 @@ balanitis
 balanus
 balarama
 balas
-balata
-balboa
 balbriggan
 balbutiate
 balcony
@@ -3431,7 +3426,6 @@ ballistics
 balloon
 ballooning
 ballot
-ballota
 ballotbox
 ballpark
 ballplayer
@@ -4582,11 +4576,11 @@ blastema
 blastemal
 blastoff
 blastula
+blat
 blatancy
 blatant
 blatantly
 blather
-blatta
 blattella
 blatter
 blattidae
@@ -5976,7 +5970,6 @@ cake
 cakes
 cakewalk
 cakile
-calaba
 calabash
 calaboose
 calabria
@@ -5991,7 +5984,6 @@ calanthe
 calash
 calbe
 calcaneal
-calcar
 calced
 calcem
 calceolaria
@@ -6332,7 +6324,6 @@ carabao
 carabidae
 carabineer
 carabiner
-caracal
 caracas
 caracole
 caracoler
@@ -6493,7 +6484,6 @@ carried
 carrier
 carriole
 carrion
-carroll
 carrom
 carronade
 carrot
@@ -6624,7 +6614,6 @@ catalase
 catalectic
 catalectin
 cataleptic
-catalo
 catalog
 catalonia
 catalpa
@@ -6709,7 +6698,6 @@ catskills
 catspaw
 catsup
 cattail
-cattalo
 cattily
 cattiness
 cattle
@@ -6799,6 +6787,7 @@ cecum
 cedar
 cedarn
 cede
+ceded
 cedere
 cedilla
 cedrela
@@ -7639,7 +7628,6 @@ claret
 clarify
 clarion
 clarity
-claro
 clary
 clash
 clasp
@@ -7926,7 +7914,6 @@ cobble
 cobbler
 coble
 cobnut
-cobol
 cobra
 cobweb
 cobwebs
@@ -7955,6 +7942,7 @@ cockamamie
 cockateel
 cockatoo
 cockcrow
+cocked
 cocker
 cockerel
 cockeyed
@@ -7972,7 +7960,6 @@ cocksucker
 cocktail
 cocky
 cocoa
-cocobolo
 coconut
 cocoon
 cocooned
@@ -7985,6 +7972,7 @@ cocytus
 coddle
 coddled
 code
+coded
 codeine
 codem
 codex
@@ -7997,6 +7985,7 @@ codlin
 codling
 codon
 codpiece
+coed
 coefficiency
 coefficient
 coelebs
@@ -8099,6 +8088,7 @@ colicky
 colicroot
 colinus
 colitis
+collab
 collaborator
 collage
 collagen
@@ -8110,6 +8100,7 @@ collarless
 collate
 collateral
 collation
+collator
 colleague
 collect
 collectanea
@@ -8414,7 +8405,6 @@ condonation
 condone
 condoned
 condor
-conduce
 conduct
 conducted
 conduction
@@ -8488,6 +8478,7 @@ conjure
 conjurer
 conjuror
 conk
+conked
 connaraceae
 connarus
 connate
@@ -8505,7 +8496,6 @@ connotate
 connotation
 connotational
 connote
-connu
 conocidos
 conoclinium
 conodont
@@ -8649,6 +8639,7 @@ convoke
 convolvulus
 convoy
 conyza
+cooed
 cooing
 cook
 cookbook
@@ -8659,7 +8650,6 @@ cookfire
 cookhouse
 cookie
 cooking
-cookoo
 cookout
 cooks
 cookshop
@@ -9434,6 +9424,7 @@ cucking
 cuckold
 cuckoldom
 cuckoo
+cuckooed
 cuculidae
 cucullate
 cuculus
@@ -9447,6 +9438,7 @@ cuddy
 cudgel
 cudgels
 cudweed
+cued
 cuff
 cuffed
 cufflink
@@ -9498,7 +9490,6 @@ cunningman
 cunningness
 cunnint
 cunoniaceae
-cuon
 cupbearer
 cupcake
 cupid
@@ -10110,9 +10101,12 @@ declare
 declared
 decline
 declining
+deco
 decoct
 decocted
 decoction
+decode
+decoded
 decoder
 decoding
 decollate
@@ -10148,6 +10142,7 @@ dedicate
 dedicated
 dedit
 deduce
+deduced
 deducible
 deduct
 deducted
@@ -10400,6 +10395,7 @@ denote
 denoted
 denouement
 denounce
+denounced
 dense
 densely
 denseness
@@ -10639,7 +10635,6 @@ detritus
 detroit
 detrude
 deuce
-deuced
 deucedly
 deum
 deus
@@ -11783,7 +11778,6 @@ dubious
 dublin
 ducal
 ducat
-duce
 duchess
 duchy
 duck
@@ -12026,12 +12020,10 @@ ebullient
 eburin
 ecarte
 ecbatic
-ecce
 eccentric
 eccentricity
 ecclesiastic
 ecclesiastical
-ecco
 eccrine
 echapper
 echelon
@@ -12126,6 +12118,7 @@ edmonton
 educate
 educated
 educe
+educed
 edward
 edwardian
 eelblenny
@@ -12436,7 +12429,6 @@ emery
 emesis
 emetic
 emetrol
-emeute
 emigrate
 emile
 emilia
@@ -12457,7 +12449,6 @@ emmanuel
 emmeleia
 emmenthal
 emmer
-emmet
 emollient
 emolument
 emotion
@@ -18035,7 +18026,6 @@ hustings
 hustle
 hustler
 hutch
-hutment
 huxley
 huzza
 hyacinth
@@ -20181,7 +20171,6 @@ knock
 knockdown
 knocked
 knocker
-knockkneed
 knockout
 knocks
 knoll
@@ -20303,14 +20292,11 @@ labiated
 labile
 labitur
 labium
-lablab
 labor
-labora
 laboratory
 labored
 laborem
 laborer
-laboro
 labors
 labrador
 labridae
@@ -20545,7 +20531,6 @@ larrea
 larrigan
 larrikin
 larrup
-lart
 lartisan
 larum
 larus
@@ -21368,8 +21353,6 @@ loathe
 loathed
 loathful
 loaves
-lobar
-lobata
 lobate
 lobby
 lobbyism
@@ -22636,6 +22619,7 @@ meerkat
 meet
 meeting
 meets
+meetup
 megabit
 megabyte
 megacosm
@@ -22760,11 +22744,9 @@ menses
 menstruum
 mental
 mentally
-mente
-mentem
+mentee
 menteur
 mentha
-menthe
 menthol
 mention
 mentioned
@@ -22772,7 +22754,6 @@ mentioning
 mentira
 mentis
 mentor
-mentum
 menu
 menura
 menurae
@@ -22907,6 +22888,7 @@ meteoritic
 meteoroid
 meteors
 meter
+meth
 methane
 methenamine
 methionine
@@ -24009,7 +23991,6 @@ mutton
 mutual
 mutuality
 mutually
-mutum
 muumuu
 muzhik
 muzzle
@@ -24650,6 +24631,7 @@ nocens
 nocent
 nocet
 nock
+nocked
 noctua
 nocturne
 nocuisse
@@ -24967,7 +24949,6 @@ nummary
 nummulite
 numps
 numskull
-nunc
 nuncio
 nundinate
 nundination
@@ -30694,7 +30675,7 @@ robing
 robinia
 robinson
 roble
-robolo
+robocall
 roborant
 robot
 robotics
@@ -30736,6 +30717,7 @@ roland
 role
 roll
 rollback
+rollbar
 rolled
 roller
 rollers
@@ -30865,7 +30847,6 @@ roti
 rotifer
 rotifera
 rotisserie
-rotl
 rotor
 rotorcraft
 rotten
@@ -35547,6 +35528,7 @@ tabby
 tabes
 tabetic
 tabid
+tabla
 tablature
 table
 tableau
@@ -36043,6 +36025,7 @@ telum
 temeritas
 temerity
 temp
+tempeh
 temper
 tempera
 temperament
@@ -36055,7 +36038,6 @@ tempest
 tempestas
 tempesttossed
 tempestuous
-tempete
 tempi
 templar
 template
@@ -36902,6 +36884,7 @@ tonue
 tony
 took
 tool
+toolbar
 toolbox
 tooling
 tools
@@ -37603,7 +37586,6 @@ tumid
 tumor
 tumour
 tumous
-tump
 tums
 tumult
 tumultuaary
@@ -37723,7 +37705,6 @@ tutted
 tutti
 tutu
 tutus
-tuum
 tuvalu
 tuxedo
 tuxedoed
@@ -37989,6 +37970,7 @@ uncapped
 uncared
 uncaught
 uncaused
+unceded
 uncensured
 unchain
 unchanging
@@ -38010,6 +37992,8 @@ unclose
 unclouded
 unclubbable
 unclutch
+uncock
+uncocked
 uncoerced
 uncoffind
 uncoif
@@ -38103,6 +38087,7 @@ undine
 undisguised
 undivided
 undo
+undock
 undocked
 undoing
 undone
@@ -38358,8 +38343,8 @@ unmask
 unmated
 unmeaning
 unmeant
-unmeet
 unmelted
+unmet
 unmindful
 unmined
 unmissed
@@ -38372,6 +38357,7 @@ unmoved
 unmoving
 unmown
 unmurmuring
+unmute
 unmuzzled
 unnamed
 unnatural

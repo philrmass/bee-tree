@@ -1383,6 +1383,7 @@ anyways
 anywhere
 aorist
 aorta
+aortal
 aortas
 aortic
 apace
@@ -2263,7 +2264,6 @@ aztec
 aztecs
 azure
 baaing
-baal
 babas
 babble
 babbled
@@ -4632,6 +4632,7 @@ byway
 byways
 byword
 cabal
+cabala
 cabals
 cabaret
 cabarets
@@ -4942,7 +4943,6 @@ captors
 capture
 capybara
 carabinieri
-caracal
 caracals
 carafe
 caramel
@@ -6267,6 +6267,7 @@ codling
 codon
 codpiece
 cods
+coed
 coefficient
 coerce
 coerced
@@ -6349,6 +6350,7 @@ coldwar
 coleslaw
 colic
 colitis
+collab
 collaborator
 collage
 collagen
@@ -6364,6 +6366,7 @@ collated
 collateral
 collates
 collation
+collator
 colleague
 collect
 collectable
@@ -6420,6 +6423,7 @@ colonnade
 colonnaded
 colons
 colony
+color
 colossal
 colossally
 colossus
@@ -6755,6 +6759,7 @@ conjuror
 conjurors
 conjury
 conk
+conked
 conker
 conkers
 conman
@@ -7074,6 +7079,7 @@ cornices
 cornish
 corns
 corny
+corolla
 corollary
 corona
 coronal
@@ -7698,6 +7704,7 @@ cubs
 cuckold
 cuckolded
 cuckoo
+cuckooed
 cuckoos
 cucumber
 cucumbers
@@ -8314,7 +8321,6 @@ decoder
 decoders
 decodes
 decoding
-decoke
 decompose
 decomposed
 decomposes
@@ -8918,7 +8924,6 @@ detrital
 detritus
 detroit
 deuce
-deuced
 deuces
 deuterium
 deuteron
@@ -10080,7 +10085,6 @@ dubbing
 dubious
 dublin
 dubs
-duce
 duchess
 duchesses
 duchies
@@ -10417,6 +10421,8 @@ edits
 educate
 educated
 educates
+educe
+educed
 eels
 eelworm
 eelworms
@@ -10979,7 +10985,6 @@ ennobling
 ennui
 enormous
 enough
-enounced
 enounces
 enquire
 enquired
@@ -18314,6 +18319,7 @@ labial
 labials
 labile
 labium
+labor
 laboratory
 labour
 labourer
@@ -20345,6 +20351,7 @@ meeter
 meeting
 meetings
 meets
+meetup
 mega
 megabyte
 megastar
@@ -20414,6 +20421,7 @@ menorah
 menswear
 mental
 mentally
+mentee
 menthol
 mention
 mentioned
@@ -20492,6 +20500,7 @@ metastases
 metastasis
 metastatic
 metatarsal
+mete
 meted
 meteor
 meteoric
@@ -20503,6 +20512,7 @@ meter
 metered
 metering
 meters
+meth
 methane
 methionine
 method
@@ -21755,6 +21765,7 @@ neonates
 neophyte
 neoprene
 nepal
+nepenthe
 nephew
 nephews
 neptunium
@@ -21937,6 +21948,8 @@ noblest
 nobly
 nobodies
 nobody
+nock
+nocked
 nocturne
 nodal
 nodded
@@ -27868,6 +27881,7 @@ robes
 robin
 robing
 robins
+robocall
 robot
 robotic
 robotics
@@ -27909,7 +27923,7 @@ roister
 role
 roles
 roll
-rollcall
+rollbar
 rolled
 roller
 rollers
@@ -32973,6 +32987,7 @@ tabasco
 tabbed
 tabbing
 tabby
+tabla
 table
 tableau
 tableaux
@@ -33408,6 +33423,8 @@ tellingly
 tells
 telltale
 temerity
+temp
+tempeh
 temper
 tempera
 temperament
@@ -34184,6 +34201,7 @@ tonsure
 tony
 took
 tool
+toolbar
 toolbox
 toolboxes
 tooled
@@ -35181,6 +35199,7 @@ uncared
 uncaring
 uncased
 uncaught
+unceded
 unchain
 unchaining
 unchanging
@@ -35197,6 +35216,8 @@ uncles
 unclog
 unclouded
 unclutch
+uncock
+uncocked
 uncoil
 uncoiling
 uncoils
@@ -35271,6 +35292,8 @@ undiluted
 undisguised
 undivided
 undo
+undock
+undocked
 undoing
 undoings
 undone
@@ -35480,6 +35503,7 @@ unmnemonic
 unmounted
 unmoved
 unmoving
+unmute
 unmuzzled
 unnamed
 unnatural
